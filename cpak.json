@@ -4,7 +4,7 @@
   "name": "scrcpy",
   "description": "Display and control Android devices over USB or TCP/IP.",
   "version": "3.3.4",
-  "image": "ghcr.io/containerpak/scrcpy@sha256:4e648fc35273ba3b554b182715d655a8ef839039c8565928284e72181a6906d2",
+  "image": "ghcr.io/containerpak/scrcpy@sha256:b1776103238774cca10efcf08830e5d2d8adc1fdc1a3d6fd9fb157bbc1630594",
   "binaries": [
     "/usr/bin/scrcpy",
     "/usr/bin/adb"
